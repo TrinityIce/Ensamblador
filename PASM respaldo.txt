@@ -1,0 +1,81 @@
+;practica numero 10
+UNO:	EQU	1
+DOS:	EQU	$2
+;ejemplo numero 1
+TRES:	EQU	3
+DOS:	EQU	$2
+	ORG	0
+;inicia el codigo
+CUA:	EQU	4
+CIN:	DS.B	1
+	CPD	1
+	CPD	10325
+SEIS:	CPD	4096
+	RMW	2
+	CPD	#3
+DOS:	DB	3
+	RMB	1
+SIETE:	EQU	7
+	CPD	1,X
+	CPD	256,X
+	CPD	4096,X
+OCHO:	DS.B	1
+	CPD	[4096,X]
+	BLE	UNO
+	LBLE	DOS
+NUEVE:	EQU	9
+;comentario adicional
+	TXS
+DIEZ:	FCB	$03
+	FDB	$03
+	FCC	"SSPTL!"
+	END
+
+
+
+
+	ORG	$FFF
+	NOP
+	INX
+E_1:	ADCA	#3
+	END
+
+
+
+	ORG	0
+    DW	2
+    DB	2
+    DC.B	2
+    FCB	2
+	FDB	2222
+    DS	34
+    DS.B	34
+    DS.W	34
+    RMB	34
+    RMW	34
+	FCC	"HOLA MUNDO"
+	END
+
+
+
+ET1:	EQU	33
+ET2:	EQU	22
+DOS:	EQU	$2
+	ORG	0
+ET3:	EQU	4
+ET5:	EQU	3
+	SWI
+ET6:	ADCA	#3
+ET7:	ADCA	#4
+ET8:	EQU	2
+	END
+
+
+
+	ORG	$0
+UNO:	EQU	2
+	SWI
+DOS:	EQU	55555
+	END
+
+
